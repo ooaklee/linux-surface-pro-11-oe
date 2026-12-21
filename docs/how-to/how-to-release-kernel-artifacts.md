@@ -187,6 +187,17 @@ Surface hardware.
 
 ## 6. Publish through the Lexr-owned workflow
 
+Use [Surface Pro 11 OE Releases](https://github.com/ooaklee/linux-surface-pro-11-oe/releases)
+as the publication destination for every new SP11 kernel. For a manual upload,
+pass `--repo ooaklee/linux-surface-pro-11-oe` to `gh release create` and
+point the announcement and Lexr download commands to that repository. Link the
+exact kernel source commit in the release notes so readers can verify provenance.
+
+Use `Surface Pro 11 - <package-version> (experimental)` for experimental
+builds and `Surface Pro 11 - <package-version> (stable)` for approved stable
+builds. Keep the GitHub tag identical to the release identity recorded in the
+Lexr bundle.
+
 Kernel publication automation lives in the standalone
 [`sp11-kernel-build.yml`](https://github.com/ooaklee/lexr.sh/blob/main/.github/workflows/sp11-kernel-build.yml)
 workflow, not in this repository. Dispatch it manually from Lexr's `main`

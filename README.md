@@ -1,16 +1,17 @@
 # ARM64 Linux on Microsoft Surface Pro 11
 
-## Current kernel release
+## Current kernel releases
 
-As of 17 November 2026, the maintained OLED/Ubuntu 26.04.1 system runs the
-stable [7.3 v15 kernel](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-qcom-x1e-7.3.0-jg-1sp11v15).
+| Release | Hardware evidence |
+| --- | --- |
+| [7.3.8-jg-1sp11v1](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/v7.3.8-jg-1sp11v1) (latest stable) | One X1E/OLED Surface booted and passed basic Wi-Fi, touch, pen and camera checks. Camera, speaker audio and microphone worked in Google Meet. Suspend and post-wake testing remain pending. [Announcement #91](https://github.com/ooaklee/linux-surface-pro-11-oe/issues/91) |
+| [7.3.3-jg-1sp11v12](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/v7.3.3-jg-1sp11v12) (prerelease) | Earlier 7.3.3 build with the Denali suspend and touchscreen recovery changes. [Announcement #90](https://github.com/ooaklee/linux-surface-pro-11-oe/issues/90) |
+| [7.3.0-jg-1sp11v15](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-qcom-x1e-7.3.0-jg-1sp11v15) (previous stable) | Earlier daily-driver baseline on the maintained X1E/OLED device. [Announcement #83](https://github.com/ooaklee/linux-surface-pro-11-oe/issues/83) |
+
 Use [Lexr 0.7.1-rc.1](https://github.com/ooaklee/lexr.sh/releases/tag/v0.7.1-rc.1)
-and its [version-matched kernel guide](https://github.com/ooaklee/lexr.sh/blob/v0.7.1-rc.1/docs/operator-manual/kernel-management.md).
-[Announcement #83](https://github.com/ooaklee/linux-surface-pro-11-oe/issues/83)
-records the evidence and remaining limits. Retain a verified working fallback
-and working userspace; v15 is a publish-consolidation release identical in
-code to the v14 qualification baseline, supersedes the earlier 7.3 releases,
-and does not require reinstalling an already matching local v15 kernel.
+or a compatible later version and keep a verified working fallback kernel.
+See the [kernel installation guide](https://github.com/ooaklee/lexr.sh/blob/v0.7.1-rc.1/docs/operator-manual/kernel-management.md)
+and browse all packages on [Surface Pro 11 OE Releases](https://github.com/ooaklee/linux-surface-pro-11-oe/releases).
 
 ## Compatible distributions and image downloads
 
