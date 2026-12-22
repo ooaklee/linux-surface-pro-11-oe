@@ -15,22 +15,20 @@ and browse all packages on [Surface Pro 11 OE Releases](https://github.com/ooakl
 
 ## Compatible distributions and image downloads
 
-The previously published experimental ARM64 live images below target the
-Surface Pro 11 **X1E/OLED** and include
-[Lexr v0.5.0-rc.3](https://github.com/ooaklee/lexr.sh/releases/tag/v0.5.0-rc.3)
-and the [SP11 v23 kernel](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-qcom-x1e-7.2.0-jg-0sp11v23).
-They retain those original identities and have not been rebuilt with the
-7.3 kernels.
-Read each release's download instructions and hardware testing limits before
-choosing an image.
+These experimental ARM64 live images use kernel `7.3.8-jg-1sp11v1-qcom-x1e`
+with external device trees. The rebuilt images passed structural validation
+and checksum checks. Physical boot and installation still need testing.
+See each release for download instructions and model limits. Use Debian and
+elementary OS in Live or Try mode because kernel package upgrades and removal
+remain unverified on those bases.
 
 | Distribution | Upstream source | Image release |
 | --- | --- | --- |
-| Ubuntu Concept Resolute | ARM64 X1E desktop snapshot, 2026-03-26 | [Ubuntu Concept v23](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-ubuntu-concept-26.04-v23-20260927) |
-| elementary OS 8.1 | ARM64 stable image, 2026-02-19 | [elementary OS v23](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-elementary-os-8.1-v23-20260927) |
-| Debian Live GNOME | ARM64 Debian 13 testing snapshot, 2024-09-02 | [Debian Live v23](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-debian-13-gnome-v23-20260927) |
-| Fedora Workstation Live 44 | AArch64 image, 44-1.7 | [Fedora Workstation v23](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-fedora-workstation-44-v23-20260927) |
-| Arch Linux ARM | AArch64 root filesystem snapshot, 2026-08-05; terminal live ISO with no desktop preselected | [Arch Linux ARM terminal v23](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-arch-linux-arm-terminal-v23-20260927) |
+| Ubuntu Concept Resolute | ARM64 X1E desktop snapshot, 2026-03-26 | [Ubuntu Concept 7.3.8](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-ubuntu-concept-26.04-7.3.8-jg-1sp11v1) |
+| elementary OS 8.1 | ARM64 stable image, 2026-02-19 | [elementary OS 7.3.8](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-elementary-os-8.1-7.3.8-jg-1sp11v1) |
+| Debian Live GNOME | ARM64 Debian 13 testing snapshot, 2024-09-02 | [Debian Live 7.3.8](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-debian-13-gnome-7.3.8-jg-1sp11v1) |
+| Fedora Workstation Live 44 | AArch64 image, 44-1.7 | [Fedora Workstation 7.3.8](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-fedora-workstation-44-7.3.8-jg-1sp11v1) |
+| Arch Linux ARM | AArch64 root filesystem snapshot, 2026-08-05; terminal live ISO with no desktop preselected | [Arch Linux ARM terminal 7.3.8](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-arch-linux-arm-terminal-7.3.8-jg-1sp11v1) |
 
 You can also [build your own](https://github.com/ooaklee/lexr.sh/blob/main/README.md#create-your-first-image)
 image with Lexr.
@@ -46,8 +44,8 @@ media. Build and checksum validation alone do not establish hardware support.
 **Preparing the USB on Windows?** Use the
 [Windows image-to-USB guide](https://github.com/ooaklee/lexr.sh/blob/main/docs/user-guide/windows-image-usb.md) to join the parts, decompress
 and verify the image, flash it with Etcher, and configure Secure Boot and USB
-boot. **Already running Linux?** Follow the release's Lexr download and
-validation commands, then the [Lexr USB workflow](https://github.com/ooaklee/lexr.sh/blob/main/docs/user-guide/installation-media.md#2-review-the-usb-target).
+boot. **Already running Linux?** Follow the release's download and
+checksum instructions, then the [Lexr USB workflow](https://github.com/ooaklee/lexr.sh/blob/main/docs/user-guide/installation-media.md#2-review-the-usb-target).
 
 ## NPU (Hexagon / Qualcomm AI)
 
@@ -108,8 +106,7 @@ identify the original packages and source archive. The v15 kernel was built
 from the exact source above, published with a matching manifest, and installed
 and validated on the maintained device as the daily driver; the feature table
 still combines dated evidence from several integration versions, not a new
-complete v15 regression run. The images above retain their separate
-[v23 identities and testing scope](https://github.com/ooaklee/linux-surface-pro-11-oe/releases/tag/sp11-qcom-x1e-7.2.0-jg-0sp11v23).
+complete v15 regression run. The rebuilt distro images above have their own media validation and hardware testing scope.
 
 Legend: ✅ hardware-verified; ⚠️ hardware-verified with material limitations or
 older-version scope; 🧪 experimental hardware result, not supported; 🧩
